@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота 6</title>
+    <style>
+        canvas { border: 1px solid #ccc; display: block; margin: 5px 0; }
+        button { margin: 3px; padding: 5px 15px; cursor: pointer; }
+        .section { display: inline-block; vertical-align: top; margin: 10px; }
+        h3 { margin: 5px 0; }
+    </style>
+</head>
+<body>
+    <div class="section">
+        <h3>Зважений граф</h3>
+        <canvas id="weightedGraph" width="600" height="600"></canvas>
+    </div>
+    <div class="section">
+        <h3>Мінімальний кістяк (алгоритм Прима)</h3>
+        <canvas id="mstCanvas" width="600" height="600"></canvas>
+        <button id="primBtn">Крок</button>
+        <button id="primReset">Скинути</button>
+        <div id="weightInfo" style="margin: 5px; font-size: 14px;"></div>
+    </div>
+    <script src="../common/prng.js"></script>
+    <script src="../common/graph.js"></script>
+    <script src="../common/draw.js"></script>
+    <script src="lab6.js"></script>
+</body>
+</html>

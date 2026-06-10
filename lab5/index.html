@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота 5</title>
+    <style>
+        canvas { border: 1px solid #ccc; display: block; margin: 5px 0; }
+        button { margin: 3px; padding: 5px 15px; cursor: pointer; }
+        .section { display: inline-block; vertical-align: top; margin: 10px; }
+        h3 { margin: 5px 0; }
+    </style>
+</head>
+<body>
+    <div class="section">
+        <h3>BFS (обхід в ширину)</h3>
+        <canvas id="bfsCanvas" width="600" height="600"></canvas>
+        <button id="bfsBtn">Крок</button>
+        <button id="bfsReset">Скинути</button>
+    </div>
+    <div class="section">
+        <h3>DFS (обхід в глибину)</h3>
+        <canvas id="dfsCanvas" width="600" height="600"></canvas>
+        <button id="dfsBtn">Крок</button>
+        <button id="dfsReset">Скинути</button>
+    </div>
+    <script src="../common/prng.js"></script>
+    <script src="../common/graph.js"></script>
+    <script src="../common/draw.js"></script>
+    <script src="lab5.js"></script>
+</body>
+</html>
